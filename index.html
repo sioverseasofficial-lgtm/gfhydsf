@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visa - 6178469500  </title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f3f4f6;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .visa-card {
+      width: 553px;
+      height: 553px;
+      background-color: #ffffff;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+    }
+
+    .card-body {
+      padding: 33px 37px 0 37px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .header-title {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #145a28;
+      line-height: 1.15;
+      flex-shrink: 0;
+      padding-left: 2px;
+    }
+
+    .header-title .ar {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .header-title .en {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-top: 2px;
+    }
+
+    .header-lines {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 4px;
+      padding: 0 4px;
+    }
+
+    .header-lines span {
+      display: block;
+      height: 1px;
+      background-color: #d6d8da;
+      width: 100%;
+    }
+
+    .header-logo {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+    }
+
+    .header-logo img {
+      width: 142px;
+      height: 48px;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Top Section: Photo + 5 Fields */
+    .top-section {
+      display: flex;
+      align-items: flex-start;
+      gap: 23px;
+      margin-bottom: 18px;
+    }
+
+    .photo-box {
+      margin-left: 13px;
+      width: 108px;
+      height: 136px;
+      border: 1px solid #66a3a3;
+      background-color: #ffffff;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .right-fields {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-top: -4px;
+    }
+
+    /* Field Row */
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .field-labels {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 11px;
+      color: #222222;
+      line-height: 1.25;
+    }
+
+    .field-labels .ar {
+      direction: rtl;
+      font-size: 11px;
+    }
+
+    .field-value {
+      height: 18px;
+      background-color: #edeeef;
+      border: 1px solid #c7c9cb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      color: #111111;
+      letter-spacing: 0.1px;
+    }
+
+    /* Bottom Full-Width Fields */
+    .bottom-fields {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    /* MRZ Section */
+    .mrz-section {
+      margin-top: auto;
+      margin-bottom: 24px;
+      text-align: center;
+      font-family: "Courier New", Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 500;
+      letter-spacing: 0.9px;
+      line-height: 1.75;
+      color: #1f2937;
+      user-select: all;
+      white-space: nowrap;
+    }
+
+    /* Bottom Status Bar */
+    .status-bar {
+      height: 26px;
+      background-color: #d5f3d7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #1e5b2e;
+      font-size: 11.5px;
+      font-weight: 500;
+      flex-shrink: 0;
+    }
+
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+      }
+      .visa-card {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="visa-card">
+    <div class="card-body">
+      <!-- Header -->
+      <header class="header">
+        <div class="header-title">
+          <span class="ar">تأشيرة</span>
+          <span class="en">VISA</span>
+        </div>
+        <div class="header-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="header-logo">
+          <img src="assets/mofa-logo.png" alt="Ministry of Foreign Affairs" />
+        </div>
+      </header>
+
+      <!-- Top Section: Photo + 5 Fields -->
+      <section class="top-section">
+        <div class="photo-box">
+          <img src="assets/photo.png" alt="Applicant Photo" />
+        </div>
+
+        <div class="right-fields">
+          <div class="field-group">
+            <div class="field-labels">
+              <span class="en">Visa No.</span>
+              <span class="ar">رقم التأشيرة</span>
+            </div>
+            <div class="field-value">6178469500</div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-labels">
+              <span class="en">Religion</span>
+              <span class="ar">الديانة</span>
+            </div>
+            <div class="field-value">Islam - الاسلام</div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-labels">
+              <span class="en">Passport Expiry Date</span>
+              <span class="ar">تاريخ انتهاء الجواز</span>
+            </div>
+            <div class="field-value">23/10/2032</div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-labels">
+              <span class="en">Date of Issue</span>
+              <span class="ar">صالحة اعتبارا من</span>
+            </div>
+            <div class="field-value">12/06/2022</div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-labels">
+              <span class="en">Valid until</span>
+              <span class="ar">صالحة لغاية</span>
+            </div>
+            <div class="field-value">11/06/2032</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Full-Width Fields -->
+      <section class="bottom-fields">
+        <div class="field-group">
+          <div class="field-labels">
+            <span class="en">Nationality</span>
+            <span class="ar">الجنسية</span>
+          </div>
+          <div class="field-value">Bangladesh - بنجلاديش</div>
+        </div>
+
+        <div class="field-group">
+          <div class="field-labels">
+            <span class="en">Date of Birth</span>
+            <span class="ar">تاريخ الميلاد</span>
+          </div>
+          <div class="field-value">10/05/2000</div>
+        </div>
+
+        <div class="field-group">
+          <div class="field-labels">
+            <span class="en">Sex</span>
+            <span class="ar">الجنس</span>
+          </div>
+          <div class="field-value">Male - ذكر</div>
+        </div>
+      </section>
+
+      <!-- Machine Readable Zone -->
+      <section class="mrz-section" aria-label="Machine Readable Zone">
+        <div>1&lt;BGDHOWLADER&lt;&lt;ROBIUL&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</div>
+        <div>A140363139BGD2901200201100220340&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;04</div>
+      </section>
+    </div>
+
+    <!-- Bottom Status Bar -->
+    <footer class="status-bar">
+      Valid - سارية
+    </footer>
+  </div>
+</body>
+</html>
